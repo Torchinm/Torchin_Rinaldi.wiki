@@ -1,8 +1,8 @@
 ==Bienvenue sur le wiki guide de l'espace==
 
-L'espace comprend les zones de l'Univers situées au-delà des atmosphères et des corps célestes. Il s'agit de l'étendue de densité quasi nulle qui sépare les astres. Même si elle n'est jamais vide
-
+Pour bien différencié l'espace de l'Univers, nous reprenons une explication de la CNES (Centre National d'Études Spatiales) qui dit : "L'Univers correspond à tout ce qui existe comme les galaxies, les planètes, les étoiles. L'espace est le territoire où s'étend cet Univers."
 L'espace peut aussi se définir en opposition à l'atmosphère terrestre.
 
 ===Sources===
 * [https://fr.wikipedia.org/wiki/Espace_(cosmologie) Wikipédia Espace (cosmologie)]
+* [https://cnes.fr/dossiers/espace CNES]
