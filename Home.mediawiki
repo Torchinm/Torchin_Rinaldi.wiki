@@ -1,12 +1,9 @@
-<h1>Bienvenue sur le wiki guide de l'espace</h1>
+==Bienvenue sur le wiki guide de l'espace==
 
 
 L'espace comprend les zones de l'Univers situées au-delà des atmosphères et des corps célestes. Il s'agit de l'étendue de densité quasi nulle qui sépare les astres. Même si elle n'est jamais vide
 
 L'espace peut aussi se définir en opposition à l'atmosphère terrestre.
 
-<h2>Sources</h2>
-<ul>
-    <li><a href="https://fr.wikipedia.org/wiki/Espace_(cosmologie)">Wikipédia Espace (cosmologie)</a></li>
-    
-</ul>
+===Sources===
+* [[https://fr.wikipedia.org/wiki/Espace_(cosmologie)|Wikipédia Espace (cosmologie)]]
