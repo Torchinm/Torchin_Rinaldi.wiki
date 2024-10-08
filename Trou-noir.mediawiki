@@ -1,7 +1,13 @@
 ==Trou noir==
-Un trou noir est un objet supermassif ayant une vitesse de libération supérieur à la vitesse de la lumière
+
+__TOC__
+
+
+[[https://github.com/Torchinm/Torchin_Rinaldi/blob/f11f3d65642670316eaa2cec51edcbce1f8ca1b3/trou_noir.jpg|frame|Trou noir]]
+
+===Definition===
+Un trou noir est un objet supermassif ayant une vitesse de libération supérieure à la vitesse de la lumière. 
 
 ===Sources===
 * 
-[[https://github.com/Torchinm/Torchin_Rinaldi/blob/f11f3d65642670316eaa2cec51edcbce1f8ca1b3/trou_noir.jpgg|frame|Trou noir]]
 
