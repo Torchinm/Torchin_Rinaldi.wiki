@@ -10,13 +10,22 @@ Un trou noir est un astre supermassif ayant une vitesse de libération supérieu
 
 Les trou noirs ont une longévité impressionnantes certains sont même là depuis presque la création de l'univers! On appelle ca des trou noirs primordiaux. On n'en sait pas tellement sur eux. Juste qu'ils existent et ont des dimensions en masse et en taille disproportionnées.
 
-[[https://github.com/Torchinm/Torchin_Rinaldi/blob/fcfb5f02287f34b87cc3913749784eb8c771a310/evolution-etoile-tn.jpg|frame|Formation]]
 
 ===Formation===
 
-Mais tout d'abord, comment se forme un trou noir?
+[[https://github.com/Torchinm/Torchin_Rinaldi/blob/fcfb5f02287f34b87cc3913749784eb8c771a310/evolution-etoile-tn.jpg|frame|Formation]]
 
-Dans la nature, un trou noir est le stade final d'une étoile supermassive. Souvent le résultat d'une géante rouge ou d'une géante bleu
+Un trou noir se forme lorsqu'une étoile géante bleue ou une supergéante rouge arrive en fin de vie. Sa gravité prends alors le dessus sur la fusion de son cœur et elle s'effondre sur elle même. Elle devient alors soit une étoile à neutron soit en une singularité.
+
+On peut aussi former un trou noir en laboratoire, lors de collision de particules, la quantité d'énergie est telle que des micro singularités se forment pendant une fraction de secondes puis disparaissent instantanément (ce phénomène se produit aussi en haute atmosphère lors de la traversée de rayons cosmiques à travers celle-ci)
+
+Mais on peu aussi en créer un en prenant un objet de masse fixe, par exemple la terre et qu'on la réduise à une taille d'une bille pour en faire une singularité. Toute la masse serait concentré en un petit point faisant que la vitesse de libération à partir de la surface serait supérieure à celle de la lumière (sauf que le trou noir serait tellement instable qu'il exploserai instantanément).
+
+===Vie===
+
+La vie d'un trou noir est assez linéaire. Peu de choses arrivent à proximité de ce géant. Le temps y est pratiquement figé. Il "avale" des étoiles et des planètes. Toute cette matière est agglomérée dans un disque d'accrétion de matière surchauffée à des milliards de degrés.
+
+La mort en revanche est bien plus longue. Elle pourrait être plus longue que la vie de l'univers lui même. Elle est expliquée par le rayonnement de Hawking. Cela consiste au fait que des particules virtuelles, qui apparaissent toujours en duo en prenant de l'énergie et qui s'annulent en rentrant en collision pour rendre cette énergie. Sauf qu'aux abords d'un trou noir ces particules viennent à se séparer et donc ne rendent pas l'énergie empreinte épuisant donc petit à petit le trou noir.
 
 ==Composition==
 
@@ -30,6 +39,7 @@ Dans la nature, un trou noir est le stade final d'une étoile supermassive. Souv
 * Une théorie vise à penser que les trou noirs sont des portes d'entrées vers un pont d'einstein-rosen (Forme de trou de vers la plus communément envisagée) et qu'il serait relié à un "Trou blanc" ou "Fontaine blanche".
 * Un trou noir supermassif est à l'origine de la plus grande explosion observée dans l'univers. En 2020, les astronomes ont observé la plus grande explosion connue dans l'Univers depuis le Big Bang, dans un amas de galaxies à 390 millions d'années-lumière. Elle a été causée par un jet de matière expulsé par le trou noir à une vitesse proche de celle de la lumière.
 * TON 618 est le trou noir le plus massif avec 66 000 000 000 masse solaire à son actif faisant 190 milliards de kilomètres, c'est-à-dire 135 000 fois plus grand que le soleil, il est le centre d'un quasar en activité.
+* La différence de gravité est telle que tout ce qui se retrouve à coté d'un trou noir est "spaghettifié". A savoir étiré jusqu'à faire un long fil d'un atome d'épaisseur.
 
 ==Cinématographie==
 * [https://www.allocine.fr/film/fichefilm_gen_cfilm=114782.html Interstellar (2013)]
