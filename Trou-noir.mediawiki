@@ -10,6 +10,7 @@ Un trou noir est un astre supermassif ayant une vitesse de libération supérieu
 
 Les trou noirs ont une longévité impressionnantes certains sont même là depuis presque la création de l'univers! On appelle ca des trou noirs primordiaux. On n'en sait pas tellement sur eux. Juste qu'ils existent et ont des dimensions en masse et en taille disproportionnées.
 
+[[https://github.com/Torchinm/Torchin_Rinaldi/blob/80ecc88a71858d42dbd01fe5e380c1a5add6908b/evolution-etoile-tn.jpg|frame|Formation]]
 ===Formation===
 
 Mais tout d'abord, comment se forme un trou noir?
