@@ -1,6 +1,6 @@
 ==Bienvenue sur le wiki guide de l'espace==
 
-Pour bien différencié l'espace de l'Univers, nous reprendrons une explication de la CNES (Centre National d'Études Spatiales) qui dit :
+Pour bien différencier l'espace de l'Univers, nous reprendrons une explication du CNES (Centre National d'Études Spatiales) qui dit :
 "L'Univers correspond à tout ce qui existe comme les galaxies, les planètes, les étoiles. L'espace est le territoire où s'étend cet Univers."
 <br>
 D'ailleurs l'espace peut aussi se définir en opposition à l'atmosphère terrestre.
