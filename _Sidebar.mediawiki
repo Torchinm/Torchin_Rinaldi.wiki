@@ -2,6 +2,15 @@
 
 * Etoiles
 ** Types d'étoiles
+***Naines brune
+***Etoiles jaunes
+***Géantes bleues
+***Géantes rouges
+***Naines blanche
+***Naine noires
+***Etoiles à neutrons
+****Pulsar
+****Magnétar
 ** Cycle de vie
 ** Nébuleuses
 ** Amas stellaires
