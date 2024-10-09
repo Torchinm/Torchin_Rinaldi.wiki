@@ -4,7 +4,7 @@ __TOC__
 [[https://github.com/Torchinm/Torchin_Rinaldi/blob/f11f3d65642670316eaa2cec51edcbce1f8ca1b3/trou_noir.jpg|frame|Trou noir]]
 
 ==Definition==
-Un trou noir est un astre supermassif ayant une vitesse de libération supérieure à la vitesse de la lumière. Cet objet céleste avait été théorisé par Einstein avant même l'observation X Cygnus X-1 par le satellite Uhuru en 1971.
+Un trou noir est un astre supermassif ayant une vitesse de libération supérieure à la vitesse de la lumière. Ce monstre spatial est unique en son genre que ce soit au niveau de ses caractéristique ou de son fonctionnement. Cet objet céleste avait été théorisé par Einstein avant même l'observation X Cygnus X-1 par le satellite Uhuru en 1971.
 
 ==Cycle de vie==
 
@@ -22,6 +22,8 @@ On peut aussi former un trou noir en laboratoire, lors de collision de particule
 Mais on peu aussi en créer un en prenant un objet de masse fixe, par exemple la terre et qu'on la réduise à une taille d'une bille pour en faire une singularité. Toute la masse serait concentré en un petit point faisant que la vitesse de libération à partir de la surface serait supérieure à celle de la lumière (sauf que le trou noir serait tellement instable qu'il exploserai instantanément).
 
 ===Vie===
+
+[[https://github.com/Torchinm/Torchin_Rinaldi/blob/feefe769b706c36d65cddd37c7008143f33a0189/trou-noir-disque-accretion-espace-1024x576.jpg|frame|Disque]]
 
 La vie d'un trou noir est assez linéaire. Peu de choses arrivent à proximité de ce géant. Le temps y est pratiquement figé. Il "avale" des étoiles et des planètes. Toute cette matière est agglomérée dans un disque d'accrétion de matière surchauffée à des milliards de degrés.
 
