@@ -49,7 +49,9 @@ Le disque de photons est le fin rayon de lumière qui orbite autour du trou noir
 
 La lentille gravitationnelle est le phénomène le plus intéressant des astres massifs. Il s'agit de l'image distordue qui fait le tour du trou noir. Elle est capable de réfracter ce qu'il y a derrière le trou noir.
 
-==Notes==
+==Sources et notes==
+
+===Notes===
 * La meilleure représentation graphique d'un trou noir avant l'observation en 2019 était la représentation de [https://interstellar.fandom.com/fr/wiki/Gargantua Gargantua] dans Interstellar.
 * A cause de la distorsion gravitationnelle un trou noir supermassif est moins dangereux qu'un mini trou noir. On pourrait même théoriquement y vivre.
 * Une théorie vise à penser que les trou noirs sont des portes d'entrées vers un pont d'einstein-rosen (Forme de trou de vers la plus communément envisagée) et qu'il serait relié à un "Trou blanc" ou "Fontaine blanche".
@@ -57,10 +59,10 @@ La lentille gravitationnelle est le phénomène le plus intéressant des astres 
 * TON 618 est le trou noir le plus massif avec 66 000 000 000 masse solaire à son actif faisant 190 milliards de kilomètres, c'est-à-dire 135 000 fois plus grand que le soleil, il est le centre d'un quasar en activité.
 * La différence de gravité est telle que tout ce qui se retrouve à coté d'un trou noir est "spaghettifié". A savoir étiré jusqu'à faire un long fil d'un atome d'épaisseur.
 
-==Cinématographie==
+===Cinématographie===
 * [https://www.allocine.fr/film/fichefilm_gen_cfilm=114782.html Interstellar (2013)]
 
-==Sources==
+===Sources===
 * [https://fr.wikipedia.org/wiki/Trou_noir Wikipédia Trou noir]
 * [https://www.acielouvert.ipsa.fr/post/ton-618-le-trou-noir-qui-d%C3%A9passe-notre-imagination#:~:text=TON%2D618%20a%2C%20quant%20%C3%A0,de%20fois%20celle%20du%20soleil.&text=En%20termes%20de%20taille%2C%20le,plus%20grand%20que%20le%20soleil. Ipsa.fr]
 * [https://www.youtube.com/@DIMENSI0N/featured Vulgarisateur Dimension]
