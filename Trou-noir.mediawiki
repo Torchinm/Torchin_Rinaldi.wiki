@@ -31,9 +31,23 @@ La mort en revanche est bien plus longue. Elle pourrait être plus longue que la
 
 ==Composition==
 
+[[https://github.com/Torchinm/Torchin_Rinaldi/blob/7cc36e510106d6eb71a8a0b7d293bc5f03c3b9c5/formes-tn.jpg|frame|composition]]
+
 ===Singularité===
 
+La singularité est le cœur du trou noir. Elle contient toute la masse de l'étoile morte à l'intérieur. C'est un point en une seule dimension qui en théorie, peut aussi devenir un anneau dans lequel on pourrait passer si le trou noir est en rotation (cela fait écho à la théorie des trous de vers).
+
 ===Horizon des évènements===
+
+L'horizon des évènements est la partie du trou noir à partir du moment où la vitesse de libération du trou noir est supérieure à la vitesse de la lumière. Aucune lumière ne s'y échappe, ne laissant que du noir dont aucune information ne s'échappe.
+
+===Disque de photons===
+
+Le disque de photons est le fin rayon de lumière qui orbite autour du trou noir faisant le tour plusieurs fois avant de s'en échapper.
+
+===Lentille gravitationnelle===
+
+La lentille gravitationnelle est le phénomène le plus intéressant des astres massifs. Il s'agit de l'image distordue qui fait le tour du trou noir. Elle est capable de réfracter ce qu'il y a derrière le trou noir.
 
 ==Notes==
 * La meilleure représentation graphique d'un trou noir avant l'observation en 2019 était la représentation de [https://interstellar.fandom.com/fr/wiki/Gargantua Gargantua] dans Interstellar.
