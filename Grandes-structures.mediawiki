@@ -2,7 +2,11 @@ __TOC__
 
 ==Definition==
 
-L'univers est vaste mais loin d'être vide, même s'il est rempli de vide il est rempli de galaxie et d'amas galactique qui sont regroupés dans des giga structures appelées les grands murs.
+L'univers est vaste mais loin d'être vide, même s'il est rempli de vide il est rempli de galaxie et d'amas galactique qui sont regroupés dans des giga structures appelées les grands murs et les grands vites.
+
+==Amas galactique==
+
+Les amas galactique, sont l'association de plusieurs galaxies liées entre elles par la gravité. C'est la grande structure la plus commune de l'univers, étant donné qu'elle est constituée de la structure la plus commune dans l'univers, à savoir les [Galaxiegalaxie.
 
 ==Grands murs==
 
@@ -23,6 +27,7 @@ A l'instar des grands murs, les grands vides sont des giga structures de vide. E
 * [https://fr.wikipedia.org/wiki/Structures_%C3%A0_grande_%C3%A9chelle_de_l%27Univers Wikipédia Grandes structures]
 * [https://fr.wikipedia.org/wiki/Grand_mur Wikipédia Grands murs]
 * [https://fr.wikipedia.org/wiki/Vide_(astronomie) Wikipédia Vide]
+* [https://fr.wikipedia.org/wiki/Amas_de_galaxies#:~:text=Un%20amas%20de%20galaxies%2C%20ou,entre%20elles%20par%20la%20gravitation. Wikipédia Amas galactique]
 * [https://www.youtube.com/@DIMENSI0N/featured Vulgarisateur Dimension]
 * [https://www.youtube.com/@hugolisoiryoutube DNDE Des frères Lisoirs]
 * [https://www.youtube.com/watch?v=ymEzkLAzv4w C'est pas sorcier]
