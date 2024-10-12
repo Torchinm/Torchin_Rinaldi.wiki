@@ -59,6 +59,8 @@ Les galaxies particulières sont des galaxies qui ne correspondent pas aux défi
 
 ==Cycle de vie==
 
+::::::::::::::::[[https://github.com/Torchinm/Torchin_Rinaldi/blob/62fa4e497e54e9b7abdb8046b9ad376032efe0bc/diapason.png|frame|Vie]]
+
 ===Formation===
 
 Les galaxies étant des amas d'étoiles, elles sont apparues très tôt dans la vie de l'univers. Leurs ingrédients étant des trou noirs et des étoiles, les premières galaxies étaient donc constituées de quasar, et de géantes bleues.
