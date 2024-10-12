@@ -6,4 +6,4 @@ Il existe différents types de planètes dans l'Univers et la quasi-totalité de
 <br>
 Les planètes telluriques sont des planètes à surface solide, constitué de métaux et de roches et si localisé dans un système solaire sont généralement proche de l'étoile. Les planètes telluriques, bien que petites de taille, sont des planètes denses, beaucoup plus que les géantes et ont une géographie propre et varié 
 Dans notre système solaire, nous avons 4 planètes telluriques : Mercure, Mars, Vénus et la Terre.
-[[https://github.com/Torchinm/Torchin_Rinaldi/blob/ae7f7138009f75c9f4905e7b99763b28e6edcc8d/Types%20Galaxies.jpg|frame|Types Galaxies]]
+[[https://github.com/Torchinm/Torchin_Rinaldi/blob/Planètes telluriques.jpeg|frame|Types Galaxies]]
