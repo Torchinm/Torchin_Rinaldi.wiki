@@ -13,7 +13,7 @@ Les trou noirs ont une longévité impressionnantes certains sont même là depu
 
 ===Formation===
 
-[[https://github.com/Torchinm/Torchin_Rinaldi/blob/fcfb5f02287f34b87cc3913749784eb8c771a310/evolution-etoile-tn.jpg|frame|Formation]]
+::::::::::::[[https://github.com/Torchinm/Torchin_Rinaldi/blob/fcfb5f02287f34b87cc3913749784eb8c771a310/evolution-etoile-tn.jpg|frame|Formation]]
 
 Un trou noir se forme lorsqu'une étoile géante bleue ou une supergéante rouge arrive en fin de vie. Sa gravité prends alors le dessus sur la fusion de son cœur et elle s'effondre sur elle même. Elle devient alors soit une étoile à neutron soit en une singularité.
 
@@ -23,7 +23,7 @@ Mais on peu aussi en créer un en prenant un objet de masse fixe, par exemple la
 
 ===Vie===
 
-[[https://github.com/Torchinm/Torchin_Rinaldi/blob/feefe769b706c36d65cddd37c7008143f33a0189/trou-noir-disque-accretion-espace-1024x576.jpg|frame|Disque]]
+::::[[https://github.com/Torchinm/Torchin_Rinaldi/blob/feefe769b706c36d65cddd37c7008143f33a0189/trou-noir-disque-accretion-espace-1024x576.jpg|frame|Disque]]
 
 La vie d'un trou noir est assez linéaire. Peu de choses arrivent à proximité de ce géant. Le temps y est pratiquement figé. Il "avale" des étoiles et des planètes. Toute cette matière est agglomérée dans un disque d'accrétion de matière surchauffée à des milliards de degrés.
 
@@ -31,7 +31,7 @@ La mort en revanche est bien plus longue. Elle pourrait être plus longue que la
 
 ==Composition==
 
-[[https://github.com/Torchinm/Torchin_Rinaldi/blob/7cc36e510106d6eb71a8a0b7d293bc5f03c3b9c5/formes-tn.jpg|frame|composition]]
+:::::::::::::::[[https://github.com/Torchinm/Torchin_Rinaldi/blob/7cc36e510106d6eb71a8a0b7d293bc5f03c3b9c5/formes-tn.jpg|frame|composition]]
 
 ===Singularité===
 
