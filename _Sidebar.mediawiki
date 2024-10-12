@@ -1,7 +1,7 @@
 ==Sommaire==
 
-* Etoiles
-** Types d'étoiles
+* Étoiles
+**Types d'étoiles
 ***Naines brune
 ***Etoiles jaunes
 ***Géantes bleues
@@ -22,11 +22,8 @@
 **Planètes orphelines
 *Trou noirs
 *Galaxie
-**Galaxie naines
-**Types de galaxies
-**Andromèdes
-**Voie lactée
-**IC 1101
+
 *Grandes structures
+**Amas Galactiques
 **Grands vides
 **Grands murs
