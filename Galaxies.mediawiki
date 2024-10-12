@@ -2,7 +2,7 @@ __TOC__
 
 ==Definition==
 
-Les galaxies sont un immense amas d'étoiles en orbite autour d'un [[Trou noir|Trou noir]] supermassif au centre de la galaxie. Il en existe plusieurs types mais elles obéissent toujours aux mêmes règles. Il en existe de toutes tailles et de toutes formes.
+Les galaxies sont un immense amas [[Étoiles|d'étoiles]] en orbite autour d'un [[Trou noir|Trou noir]] supermassif au centre de la galaxie. Il en existe plusieurs types mais elles obéissent toujours aux mêmes règles. Il en existe de toutes tailles et de toutes formes.
 
 {| class="wikitable" 
 |+ '''Quelques exemples de galaxies'''
@@ -35,7 +35,7 @@ Les galaxies sont un immense amas d'étoiles en orbite autour d'un [[Trou noir|T
 
 ===Elliptique===
 
-Les galaxies elliptiques ont une forme ovale ou sphérique et ne possèdent pas de bras spiraux. Elles sont généralement constituées d'étoiles vieilles. Elles peuvent varier de petites tailles à des géantes comme IC 1101, la plus grande galaxie connue.
+Les galaxies elliptiques ont une forme ovale ou sphérique et ne possèdent pas de bras spiraux. Elles sont généralement constituées [[Étoiles|d'étoiles]] vieilles. Elles peuvent varier de petites tailles à des géantes comme IC 1101, la plus grande galaxie connue.
 
 ===Lenticulaire===
 
@@ -43,11 +43,11 @@ Les galaxies lenticulaires sont des galaxies à mi-chemin entre la forme ellipti
 
 ===Spirale===
 
-Les galaxies spirales sont caractérisées par des bras d'étoiles enroulés autour du noyau central très riche en étoile due à l'attraction gravitationnelle du trou noir central. Ces bras regorgent d'étoiles jeunes, de gaz et de poussière, ce qui les rend souvent très brillants.
+Les galaxies spirales sont caractérisées par des bras [[Étoiles|d'étoiles]] enroulés autour du noyau central très riche en étoile due à l'attraction gravitationnelle du [[Trou noir|trou noir]] central. Ces bras regorgent [[Étoiles|d'étoiles]] jeunes, de gaz et de poussière, ce qui les rend souvent très brillants.
 
 ===Spirale barrée===
 
-Les galaxies spirales barrées ont, en plus de leurs bras spiraux, une structure en forme de barre qui traverse leur centre. Cette barre est composée d'étoiles plus anciennes et relie le noyau central aux bras spiraux, ce qui fait que les bras ne touchent pas le noyaux central. Environ les deux tiers des galaxies spirales sont barrées.
+Les galaxies spirales barrées ont, en plus de leurs bras spiraux, une structure en forme de barre qui traverse leur centre. Cette barre est composée [[Étoiles|d'étoiles]] plus anciennes et relie le noyau central aux bras spiraux, ce qui fait que les bras ne touchent pas le noyaux central. Environ les deux tiers des galaxies spirales sont barrées.
 
 ===Irrégulière===
 
@@ -63,18 +63,18 @@ Les galaxies particulières sont des galaxies qui ne correspondent pas aux défi
 
 ===Formation===
 
-Les galaxies étant des amas d'étoiles, elles sont apparues très tôt dans la vie de l'univers. Leurs ingrédients étant des trou noirs et des étoiles, les premières galaxies étaient donc constituées de quasar, et de géantes bleues.
+Les galaxies étant des amas [[Étoiles|d'étoiles]], elles sont apparues très tôt dans la vie de l'univers. Leurs ingrédients étant des [[Trou noir|trou noirs]] et des [[Étoiles|étoiles]], les premières galaxies étaient donc constituées de quasar, et de géantes bleues.
 
 ===Vie===
 
-Tout d'abord la première forme d'une galaxie est elliptique puis au fur et à mesure de son existence, la gravité de la du trou noir va aligner les étoiles sur le même plan, celui de son équateur.
+Tout d'abord la première forme d'une galaxie est elliptique puis au fur et à mesure de son existence, la gravité de la du [[Trou noir|trou noir]] va aligner les [[Étoiles|étoiles]] sur le même plan, celui de son équateur.
 
 ==Sources et notes==
 
 ===Notes===
 
-* Avant, quand on pensait que l'univers s'arrêtais aux frontières de notre propre galaxie, les galaxies observées étaient prises pour des nébuleuses.
-* Malgré l'évidence, la voie lactée n'a été découverte qu'en 1918-1928.
+* Avant, quand on pensait que l'univers s'arrêtais aux frontières de notre propre galaxie, les galaxies observées étaient prises pour des [[Étoiles|nébuleuses]].
+* Malgré la facilité d'observation, la voie lactée n'a été découverte qu'en 1918-1928.
 
 ===Sources===
 * [https://fr.wikipedia.org/wiki/Galaxie/Trou_noir Wikipédia Galaxies]
