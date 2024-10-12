@@ -1,29 +1,28 @@
 ==Sommaire==
 
-* Étoiles
-**Types d'étoiles
-***Naines brune
-***Etoiles jaunes
-***Géantes bleues
-***Géantes rouges
-***Naines blanche
-***Naine noires
-***Etoiles à neutrons
-****Pulsar
-****Magnétar
-** Cycle de vie
-** Nébuleuses
-** Amas stellaires
-** Gaz stellaires
-* Planètes
-** Planètes telluriques
-**Planètes gazeuses
-**Planètes naines
-**Planètes orphelines
-*Trou noirs
-*Galaxie
-
-*Grandes structures
-**Amas Galactiques
-**Grands vides
-**Grands murs
+*[[Étoiles|Étoiles]]
+**[[Étoiles|Types d'étoiles]]
+***[[Étoiles|Naines brune]]
+***[[Étoiles|Etoiles jaunes]]
+***[[Étoiles|Géantes bleues]]
+***[[Étoiles|Géantes rouges]]
+***[[Étoiles|Naines blanche]]
+***[[Étoiles|Naine noires]]
+***[[Étoiles|Etoiles à neutrons]]
+****[[Étoiles|Pulsar]]
+****[[Étoiles|Magnétar]]
+**[[Étoiles|Cycle de vie]]
+**[[Étoiles|Nébuleuses]]
+**[[Étoiles|Amas stellaires]]
+**[[Étoiles|Gaz stellaires]]
+*[[Planètes|Planètes]]
+**[[Planètes|Planètes telluriques]]
+**[[Planètes|Planètes gazeuses]]
+**[[Planètes|Planètes naines]]
+**[[Planètes|Planètes orphelines]]
+*[[Trou noir|Trou noirs]]
+*[[Galaxies|Galaxie]]
+*[[Grandes structures|Grandes structures]]
+**[[Grandes structures|Amas Galactiques]]
+**[[Grandes structures|Grands vides]]
+**[[Grandes structures|Grands murs]]
