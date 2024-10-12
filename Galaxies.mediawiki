@@ -30,6 +30,17 @@ Les galaxies sont un immense amas d'étoiles en orbite autour d'un [[Trou noir|T
 
 ==Types de galaxies==
 
+[[https://github.com/Torchinm/Torchin_Rinaldi/blob/ae7f7138009f75c9f4905e7b99763b28e6edcc8d/Types%20Galaxies.jpg|frame|Types Galaxies]]
+
+
+===Elliptique===
+
+Les galaxies elliptiques ont une forme ovale ou sphérique et ne possèdent pas de bras spiraux. Elles sont généralement constituées d'étoiles vieilles. Elles peuvent varier de petites tailles à des géantes comme IC 1101, la plus grande galaxie connue.
+
+===Lenticulaire===
+
+Les galaxies lenticulaires sont des galaxies à mi-chemin entre la forme elliptique et spirales. Leur bras ne sont pas encore formés, mais elles ont leur forme de disque typiques des galaxies spirales.
+
 ===Spirale===
 
 Les galaxies spirales sont caractérisées par des bras d'étoiles enroulés autour du noyau central très riche en étoile due à l'attraction gravitationnelle du trou noir central. Ces bras regorgent d'étoiles jeunes, de gaz et de poussière, ce qui les rend souvent très brillants.
@@ -38,23 +49,23 @@ Les galaxies spirales sont caractérisées par des bras d'étoiles enroulés aut
 
 Les galaxies spirales barrées ont, en plus de leurs bras spiraux, une structure en forme de barre qui traverse leur centre. Cette barre est composée d'étoiles plus anciennes et relie le noyau central aux bras spiraux, ce qui fait que les bras ne touchent pas le noyaux central. Environ les deux tiers des galaxies spirales sont barrées.
 
-===Elliptique===
-
-Les galaxies elliptiques ont une forme ovale ou sphérique et ne possèdent pas de bras spiraux. Elles sont généralement constituées d'étoiles vieilles. Elles peuvent varier de petites tailles à des géantes comme IC 1101, la plus grande galaxie connue.
-
 ===Irrégulière===
 
 Les galaxies irrégulières n'ont pas de forme définie. Elles sont souvent le résultat de collisions ou d'interactions gravitationnelles avec d'autres galaxies.
+
+===Particulière===
+
+Les galaxies particulières sont des galaxies qui ne correspondent pas aux définitions classiques des galaxies mais conservent une forme régulière. Elles ont les même conditions de formations que les galaxies irrégulière.
 
 ==Cycle de vie==
 
 ===Formation===
 
-Les galaxies étant des amas d'étoiles, elles sont apparues très tôt dans la vie de l'univers. Leurs ingrédients étant des trou noirs et des étoiles, les premières galaxies étaient donc constituées de quasar, et de 
+Les galaxies étant des amas d'étoiles, elles sont apparues très tôt dans la vie de l'univers. Leurs ingrédients étant des trou noirs et des étoiles, les premières galaxies étaient donc constituées de quasar, et de géantes bleues.
 
 ===Vie===
 
-==Types de galaxies==
+Tout d'abord la première forme d'une galaxie est elliptique 
 
 ===Notes===
 
