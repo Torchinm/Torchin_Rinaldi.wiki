@@ -2,14 +2,55 @@ __TOC__
 
 ==Definition==
 
-Les galaxies sont un immense amas d'étoiles en orbite autour d'un [[Trou noir|Trou noir]] supermassif
+Les galaxies sont un immense amas d'étoiles en orbite autour d'un [[Trou noir|Trou noir]] supermassif au centre de la galaxie. Il en existe plusieurs types mais elles obéissent toujours aux mêmes règles. Il en existe de toutes tailles et de toutes formes.
+
+{| class="wikitable" 
+|+ '''Quelques exemples de galaxies'''
+|-
+! Nom !! Type !! Taille
+|-
+| Voie lactée || Spirale barrée || 100 000 AL
+|-
+| Andromède || Spirale || 220 000 AL
+|-
+| IC 1101 || Elliptique || 6 000 000 AL
+|-
+| Petit Nuage de Magellan || Irrégulière || 7 000 AL
+|-
+| NGC 1300 || Spirale barrée || 110 000 AL
+|-
+| Centaurus A || Elliptique || 60 000 AL
+|-
+| M87 || Elliptique || 980 000 AL
+|-
+| Messier 82 (M82) || Irrégulière || 37 000 AL
+|-
+| NGC 5866 || Lenticulaire || 60 000 AL
+|}
+
+==Types de galaxies==
+
+===Spirale===
+
+Les galaxies spirales sont caractérisées par des bras d'étoiles enroulés autour du noyau central très riche en étoile due à l'attraction gravitationnelle du trou noir central. Ces bras regorgent d'étoiles jeunes, de gaz et de poussière, ce qui les rend souvent très brillants.
+
+===Spirale barrée===
+
+Les galaxies spirales barrées ont, en plus de leurs bras spiraux, une structure en forme de barre qui traverse leur centre. Cette barre est composée d'étoiles plus anciennes et relie le noyau central aux bras spiraux, ce qui fait que les bras ne touchent pas le noyaux central. Environ les deux tiers des galaxies spirales sont barrées.
+
+===Elliptique===
+
+Les galaxies elliptiques ont une forme ovale ou sphérique et ne possèdent pas de bras spiraux. Elles sont généralement constituées d'étoiles vieilles. Elles peuvent varier de petites tailles à des géantes comme IC 1101, la plus grande galaxie connue.
+
+===Irrégulière===
+
+Les galaxies irrégulières n'ont pas de forme définie. Elles sont souvent le résultat de collisions ou d'interactions gravitationnelles avec d'autres galaxies.
 
 ==Cycle de vie==
 
 ===Formation===
 
-Les galax
-[[https://github.com/Torchinm/Torchin_Rinaldi/blob/fcfb5f02287f34b87cc3913749784eb8c771a310/evolution-etoile-tn.jpg|frame|Formation]]
+Les galaxies étant des amas d'étoiles, sont apparues très tôt dans l'univers.
 
 ===Vie===
 
@@ -17,7 +58,8 @@ Les galax
 
 ===Notes===
 
-* Avant, quand on pensait que l'univers s'arrêtais aux frontières de notre propre galaxie
+* Avant, quand on pensait que l'univers s'arrêtais aux frontières de notre propre galaxie.
+* Malgré l'évidence, la voie lactée n'a été découverte qu'en 1918-1928.
 
 ===Sources===
-* [https://fr.wikipedia.org/wiki/Trou_noir Wikipédia Trou noir]
+* [https://fr.wikipedia.org/wiki/Galaxie/Trou_noir Wikipédia Galaxies]
