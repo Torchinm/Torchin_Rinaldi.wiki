@@ -2,13 +2,18 @@ __TOC__
 
 ==Definition==
 
+Les galaxies sont un immense amas d'étoiles en orbite autour d'un [[Trou noir|Trou noir]] supermassif
+
 ==Cycle de vie==
 
 ===Formation===
 
+Les galax
 [[https://github.com/Torchinm/Torchin_Rinaldi/blob/fcfb5f02287f34b87cc3913749784eb8c771a310/evolution-etoile-tn.jpg|frame|Formation]]
 
 ===Vie===
+
+==Types de galaxies==
 
 ===Notes===
 
