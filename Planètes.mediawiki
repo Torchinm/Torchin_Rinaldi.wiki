@@ -10,5 +10,5 @@ Dans notre système solaire, nous avons 4 planètes telluriques : Mercure, Mars,
 [[https://github.com/Torchinm/Torchin_Rinaldi/blob/1062b228ad2fbf3050f84902ab38cfa089e5636b/Plan%C3%A8tes%20telluriques.jpg|frame]]
 <br>
 <br>
-<br>
 ===Notes===
+Parmi
