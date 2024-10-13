@@ -2,13 +2,13 @@ __TOC__
 
 ==Définition==
 
-L'univers est vaste mais loin d'être vide, même s'il est rempli de vide il est rempli de [[Galaxies|galaxie]] et d'amas galactique qui sont regroupés dans des giga structures appelées les grands murs et les grands vites.
+L'univers est vaste mais loin d'être vide, même s'il est rempli de vide, il est surtout rempli de [[Galaxies|galaxies]] et d'amas galactique qui sont regroupés dans des giga structures appelées les grands murs et les grands vites.
 
 [[https://github.com/Torchinm/Torchin_Rinaldi/blob/1062b228ad2fbf3050f84902ab38cfa089e5636b/strucutre-galactique-illustris.jpg|frame|Gigastructure]]
 
 ==Amas galactique==
 
-Les amas galactique, sont l'association de plusieurs galaxies liées entre elles par la gravité. C'est la grande structure la plus commune de l'univers, étant donné qu'elle est constituée de la structure la plus commune dans l'univers, à savoir les [[Galaxies|galaxie]].
+Les amas galactique, sont l'association de plusieurs galaxies liées entre elles par la gravité. C'est la grande structure la plus commune de l'univers, étant donné qu'elle est constituée de la structure la plus commune dans l'univers, à savoir les [[Galaxies|galaxies]].
 
 ::::::::::::::[[https://github.com/Torchinm/Torchin_Rinaldi/blob/1062b228ad2fbf3050f84902ab38cfa089e5636b/Galaxies_du_Groupe_local.svg.png|frame|Groupe Local]]
 
