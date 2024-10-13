@@ -30,7 +30,6 @@ Les naines blanches sont les restes d'une [[Étoiles|étoile]] de taille moyenne
 
 === Naines noires ===
 Les naines noires sont théoriquement des naines blanches qui ont complètement perdu leur chaleur et lumière. Aucune n’a été observée, car l'univers est trop jeune pour en contenir.
-[[https://github.com/Torchinm/Torchin_Rinaldi/blob/6e07385a67251be321cf32de538539f50f82aa11/etoile-naine-noire.jpeg|frame]]
 
 === Étoiles à neutrons ===
 Les étoiles à neutrons sont les vestiges d’étoiles massives après une supernova. Elles sont incroyablement denses et ont des propriétés magnétiques extrêmes.
