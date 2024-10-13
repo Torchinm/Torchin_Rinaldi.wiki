@@ -4,22 +4,21 @@ __TOC__
 [[https://github.com/Torchinm/Torchin_Rinaldi/blob/5bee4565f881269585e3aa72ece3784a93629935/f959b423ee_50149009_trou-noir-m87-2-event-horizon-telescope-collaboration.jpg|frame|Trou noir]]
 
 ==Definition==
-Un trou noir est un astre supermassif ayant une vitesse de libération supérieure à la vitesse de la lumière. Ce monstre spatial est unique en son genre que ce soit au niveau de ses caractéristique ou de son fonctionnement. Cet objet céleste avait été théorisé par Einstein avant même l'observation X Cygnus X-1 par le satellite Uhuru en 1971.
+Un trou noir est un astre supermassif ayant une vitesse de libération supérieure à la vitesse de la lumière. Ce monstre spatial est unique en son genre que ce soit au niveau de ses caractéristiques ou de son fonctionnement. Cet objet céleste avait été théorisé par Einstein avant même l'observation de X Cygnus X-1 par le satellite Uhuru en 1971.
 
 ==Cycle de vie==
 
-Les trou noirs ont une longévité impressionnantes certains sont même là depuis presque la création de l'univers! On appelle ca des trou noirs primordiaux. On n'en sait pas tellement sur eux. Juste qu'ils existent et ont des dimensions en masse et en taille disproportionnées.
-
+Les trou noirs ont une longévité impressionnante certain sont même là depuis presque la création de l'univers! On appelle ces trou noirs, les trou noirs primordiaux. On n'en sait pas tellement sur eux. Juste qu'ils existent et ont des dimensions en masse et en taille hallucinantes.
 
 ===Formation===
 
 ::::::::::::[[https://github.com/Torchinm/Torchin_Rinaldi/blob/fcfb5f02287f34b87cc3913749784eb8c771a310/evolution-etoile-tn.jpg|frame|Formation]]
 
-Un trou noir se forme lorsqu'une [[Étoiles|étoile]] géante bleue ou une supergéante rouge arrive en fin de vie. Sa gravité prends alors le dessus sur la fusion de son cœur et elle s'effondre sur elle même. Elle devient alors soit une [[Étoiles|étoile]] à neutron soit en une singularité.
+Un trou noir se forme lorsqu'une [[Étoiles|étoile]] qu'une supergéante rouge arrive en fin de vie. Sa gravité prends alors le dessus sur la fusion de son cœur et elle s'effondre sur elle même. Elle devient alors soit une [[Étoiles|étoile]] à neutron, soit une singularité.
 
-On peut aussi former un trou noir en laboratoire, lors de collision de particules, la quantité d'énergie est telle que des micro singularités se forment pendant une fraction de secondes puis disparaissent instantanément (ce phénomène se produit aussi en haute atmosphère lors de la traversée de rayons cosmiques à travers celle-ci)
+On peut aussi former un trou noir en laboratoire, lors de collision de particules, la quantité d'énergie est telle que des micro singularités se forment pendant une fraction de seconde puis disparaissent instantanément (ce phénomène se produit aussi en haute atmosphère lors de la traversée de rayons cosmiques à travers celle-ci)
 
-Mais on peu aussi en créer un en prenant un objet de masse fixe, par exemple la terre et qu'on la réduise à une taille d'une bille pour en faire une singularité. Toute la masse serait concentré en un petit point faisant que la vitesse de libération à partir de la surface serait supérieure à celle de la lumière (sauf que le trou noir serait tellement instable qu'il exploserai instantanément).
+Mais on peu aussi en créer un en prenant un objet de masse fixe, par exemple la terre et qu'on la réduis à une taille d'une bille pour en faire une singularité. Toute la masse serait concentrée en un petit point faisant que la vitesse de libération à partir de la surface serait supérieure à celle de la lumière (Le trou noir serait tellement instable qu'il exploserai instantanément).
 
 ===Vie===
 
@@ -27,7 +26,7 @@ Mais on peu aussi en créer un en prenant un objet de masse fixe, par exemple la
 
 La vie d'un trou noir est assez linéaire. Peu de choses arrivent à proximité de ce géant. Le temps y est pratiquement figé. Il "avale" des [[Étoiles|étoiles]] et des [[Planètes|planètes]]. Toute cette matière est agglomérée dans un disque d'accrétion de matière surchauffée à des milliards de degrés.
 
-La mort en revanche est bien plus longue. Elle pourrait être plus longue que la vie de l'univers lui même. Elle est expliquée par le rayonnement de Hawking. Cela consiste au fait que des particules virtuelles, qui apparaissent toujours en duo en prenant de l'énergie et qui s'annulent en rentrant en collision pour rendre cette énergie. Sauf qu'aux abords d'un trou noir ces particules viennent à se séparer et donc ne rendent pas l'énergie empreinte épuisant donc petit à petit le trou noir.
+La mort en revanche est bien plus longue. Elle pourrait même être plus longue que la vie de l'univers lui même. Elle est expliquée par le rayonnement de Hawking. Cela fait appel aux particules virtuelles qui apparaissent toujours en duo en prenant de l'énergie et qui s'annulent en rentrant en collision pour rendre cette énergie. Sauf qu'aux abords d'un trou noir ces particules viennent à se séparer et donc ne rendent pas l'énergie empruntée épuisant donc petit à petit l'énergie du trou noir.
 
 ==Composition==
 
@@ -39,7 +38,7 @@ La singularité est le cœur du trou noir. Elle contient toute la masse de [[Ét
 
 ===Horizon des évènements===
 
-L'horizon des évènements est la partie du trou noir à partir du moment où la vitesse de libération du trou noir est supérieure à la vitesse de la lumière. Aucune lumière ne s'y échappe, ne laissant que du noir dont aucune information ne s'échappe.
+L'horizon des évènements est la partie du trou noir à partir du moment où la vitesse de libération est supérieure à la vitesse de la lumière. Rien ne s'échappe de cette zone, ne laissant qu'un horizon noir.
 
 ===Disque de photons===
 
