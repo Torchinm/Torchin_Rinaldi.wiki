@@ -45,11 +45,11 @@ Un magnétar est une étoile à neutrons avec un champ magnétique extrêmement 
 
 Les nébuleuses sont des nuages de gaz et de poussière où naissent les étoiles. Ce sont des pépinières stellaires, et elles peuvent aussi être formées par l'explosion d'une supernova.
 
-=== Amas stellaires ===
+==== Amas stellaires ====
 
 Les amas stellaires sont des groupes d’étoiles qui sont nées dans la même région de l’espace à partir du même nuage de gaz. Il existe deux types principaux d'amas : les amas ouverts et les amas globulaires.
 
-=== Gaz stellaires ===
+==== Gaz stellaires ====
 
 Les étoiles sont principalement composées d'hydrogène et d'hélium. Ces gaz sont transformés par fusion nucléaire en éléments plus lourds au cours de la vie d’une étoile.
 
