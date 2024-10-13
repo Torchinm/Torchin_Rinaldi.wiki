@@ -1,22 +1,26 @@
-Il existe différents types de planètes dans l'Univers et la quasi-totalité de ces types sont retrouvables dans notre système solaire. On peut classifié ces différents types de planètes en 4 grandes catégories : les planètes telluriques et les planètes géantes. Je vous laisse découvrir toutes leurs caractéristiques à travers ce wiki.
-<br>
-<br>
+Il existe différents types de planètes dans l'Univers et la quasi-totalité de ces types sont retrouvables dans notre système solaire. On peut classifier ces différents types de planètes en 4 grandes catégories : les planètes telluriques et les planètes géantes. Je vous laisse découvrir toutes leurs caractéristiques à travers ce wiki.
+
 ==Les planètes telluriques==
-<br>
-Les planètes telluriques sont des planètes à surface solide, constitué de métaux et de roches et si localisé dans un système solaire sont généralement proche de l'étoile. Les planètes telluriques, bien que petites de taille, sont des planètes denses, beaucoup plus que les géantes et ont une géographie propre et varié.
-<br>
+
+Les planètes telluriques sont des planètes à surface solide, constituée de métaux et de roches et si localisé dans un système solaire sont généralement proche de l'étoile. Les planètes telluriques, bien que petites de taille, sont des planètes denses, beaucoup plus que les géantes et ont une géographie propre et varié.
+
 Dans notre système solaire, nous avons 4 planètes telluriques : Mercure, Mars, Vénus et la Terre.
+
 ===Nos Planètes Telluriques===
+
 [[https://github.com/Torchinm/Torchin_Rinaldi/blob/1062b228ad2fbf3050f84902ab38cfa089e5636b/Plan%C3%A8tes%20telluriques.jpg|frame]]
-<br>
-<br>
+
 ==Les géantes gazeuses et géantes glacées==
-<br>
-Les planètes géantes gazeuses et géantes glacées caractérisées par leurs compositions d'hydrogène et d'hélium et l'absence de surface solide. Elles sont aussi caractérisées par leurs atmosphères épaisse et nuageuses et la présence tempêtes. Elles sont à des températures variées, mais généralement les géantes gazeuses sont plus chaudes que les géantes glacées, d'ailleurs, comparées aux glacées, les géantes gazeuses sont plus grandes. Dans notre système solaire, on en retrouve 4 : Saturne et Jupiter pour les gazeuses et Neptune et Uranus pour les glacées.
+
+Les planètes géantes gazeuses et géantes glacées sont caractérisées par leurs compositions d'hydrogène et d'hélium et l'absence de surface solide. Elles sont aussi caractérisées par leurs atmosphères épaisse et nuageuses et la présence tempêtes. Elles sont à des températures variées, mais généralement les géantes gazeuses sont plus chaudes que les géantes glacées, d'ailleurs, comparées aux glacées, les géantes gazeuses sont plus grandes. Dans notre système solaire, on en retrouve 4 : Saturne et Jupiter pour les gazeuses et Neptune et Uranus pour les glacées.
+
 ===Nos géantes gazeuses===
+
 [[https://github.com/Torchinm/Torchin_Rinaldi/blob/f7a4e06eed3e7a5a7c675f6876c417cb19bb4689/gazeuses.jpg|frame]]
+
 ===Nos géantes glacées===
+
 [[https://github.com/Torchinm/Torchin_Rinaldi/blob/069a61b5c868f98de3c951a74bab99a9b5eb6a22/Glaciaire.jpg|frame]]
-<br>
+
 ==Notes==
-Parmi les planètes présentées ci-dessus, il existe quelques variantes de planètes qui ont leurs spécificités comme les planètes naines et les planètes orphelines. Toutes deux pouvant être des planètes géantes ou telluriques, les naines ont la particularité de ne pas avoir complètement nettoyer les déchets qui sont en orbite autour d'elles, tandis que les orphelines ont la particularité de ne pas être raccrocher à une étoile.
+* Parmi les planètes présentées ci-dessus, il existe quelques variantes de planètes qui ont leurs spécificités comme les planètes naines et les planètes orphelines. Toutes deux pouvant être des planètes géantes ou telluriques, les naines ont la particularité de ne pas avoir complètement nettoyer les déchets qui sont en orbite autour d'elles, tandis que les orphelines ont la particularité de ne pas être raccrocher à une étoile.
