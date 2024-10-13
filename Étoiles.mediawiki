@@ -25,6 +25,7 @@ Les géantes rouges sont des étoiles en fin de vie qui ont épuisé leur stock 
 
 === Naines blanches ===
 Les naines blanches sont les restes d'une [[Étoiles|étoile]] de taille moyenne, comme le Soleil, après qu'elle a expulsé ses couches externes. Elles sont extrêmement denses et chaudes, mais elles finissent par se refroidir pour devenir des naines noires.
+[[https://github.com/Torchinm/Torchin_Rinaldi/blob/069db2933430ea478ee07ae9166ee380b35263ae/viesoleil.jpg|frame]]
 
 === Naines noires ===
 Les naines noires sont théoriquement des naines blanches qui ont complètement perdu leur chaleur et lumière. Aucune n’a été observée, car l'univers est trop jeune pour en contenir.
