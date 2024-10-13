@@ -1,85 +1,65 @@
 __TOC__
 
-1. Étoiles de la séquence principale (naines)
-La plupart des étoiles de l'univers sont des étoiles de la séquence principale, y compris notre Soleil. Elles convertissent de l'hydrogène en hélium par fusion nucléaire dans leur noyau.
+== Cycle de vie ==
 
-Naines rouges (type M) :
+Les étoiles naissent dans des nébuleuses, des nuages de gaz et de poussière. Au cours de leur vie, elles subissent une série de transformations qui dépendent de leur masse initiale. Les étoiles les plus petites peuvent devenir des naines blanches, tandis que les plus massives finissent en supernova pour devenir soit des étoiles à neutrons, soit des [[Trou noir|trous noirs]].
 
-Température de surface : < 3 500 K
-Masse : 0,08 à 0,6 masse solaire
-Très communes, petites et relativement froides. Elles brillent faiblement et leur durée de vie est très longue (des centaines de milliards d'années).
-Exemples : Proxima Centauri.
-Naines oranges (type K) :
+== Types d'étoiles ==
 
-Température de surface : 3 500 à 5 000 K
-Masse : 0,6 à 0,8 masse solaire
-Moins lumineuses que le Soleil, mais plus chaudes que les naines rouges.
-Exemples : Alpha Centauri B.
-Naines jaunes (type G) :
+Les étoiles sont des astres en fusion nucléaire dont la luminosité varie selon leur composition et leur taille. Elles constituent la majorité des objets visibles dans le ciel nocturne et viennent dans plusieurs types.
 
-Température de surface : 5 000 à 6 000 K
-Masse : 0,8 à 1,2 masse solaire
-Étoiles comme notre Soleil, dont la durée de vie est d'environ 10 milliards d'années.
-Exemple : Le Soleil.
-Naines bleues (type O et B) :
+=== Naines brunes ===
+Les naines brunes sont des étoiles ratées, ayant une masse insuffisante pour initier la fusion de l'hydrogène. Elles sont plus massives que des [[Planètes|planètes]] géantes comme Jupiter, mais ne produisent pas de lumière visible. 
 
-Température de surface : > 10 000 K
-Masse : > 2 masses solaires
-Très massives, extrêmement lumineuses et chaudes. Elles brûlent leur carburant très rapidement et vivent seulement quelques millions d'années.
-Exemples : Rigel, Naos.
-2. Géantes et supergéantes
-Les étoiles massives évoluent en géantes et supergéantes après avoir quitté la séquence principale.
+=== Étoiles jaunes ===
+Les étoiles jaunes, comme notre Soleil, sont des étoiles de la séquence principale qui convertissent de l’hydrogène en hélium dans leur noyau.
 
-Géantes rouges :
+=== Géantes bleues ===
+Les géantes bleues sont des étoiles massives et très chaudes, dont la couleur bleue provient de leur température de surface élevée. Ces étoiles brillent intensément mais ont une durée de vie courte à cause de leur taille.
 
-Température de surface : 2 000 à 4 000 K
-Une étoile de masse modérée (comme le Soleil) devient une géante rouge lorsqu'elle commence à fusionner l'hélium après avoir épuisé son hydrogène.
-Très grandes, mais relativement froides à la surface.
-Exemples : Bételgeuse.
-Supergéantes :
+!!!!! MET UNE IMAGE ICI !!!!!
+(Description de l'image recherchée : Illustration d'une géante bleue avec ses caractéristiques principales comme la taille et la luminosité comparées au soleil.)
 
-Température : Varie selon le type (rouge, bleue)
-Masses très élevées (plusieurs dizaines de masses solaires), extrêmement brillantes et volumineuses. Elles finissent souvent leur vie en supernova.
-Exemples : Antarès, Rigel.
-3. Étoiles mortes (restes stellaires)
-Ces objets stellaires sont les produits finaux de l'évolution des étoiles.
+=== Géantes rouges ===
+Les géantes rouges sont des étoiles en fin de vie qui ont épuisé leur stock d'hydrogène. Elles s'étendent énormément en refroidissant, prenant une couleur rougeâtre.
 
-Naines blanches :
+=== Naines blanches ===
+Les naines blanches sont les restes d'une [[Étoiles|étoile]] de taille moyenne, comme le Soleil, après qu'elle a expulsé ses couches externes. Elles sont extrêmement denses et chaudes, mais elles finissent par se refroidir pour devenir des naines noires.
 
-Température : > 100 000 K (au départ, mais refroidissent lentement)
-Résidu d'une étoile comme le Soleil après avoir épuisé son carburant et expulsé ses couches extérieures. Dense et de la taille de la Terre environ, mais très massive.
-Elles finissent par se refroidir en devenant des naines noires (théorique, car aucune n'a encore eu le temps de le faire depuis le début de l'univers).
-Exemple : Sirius B.
-Étoiles à neutrons :
+=== Naines noires ===
+Les naines noires sont théoriquement des naines blanches qui ont complètement perdu leur chaleur et lumière. Aucune n’a été observée, car l'univers est trop jeune pour en contenir.
 
-Masse : 1,4 à 3 masses solaires (mais compressées en une sphère d'environ 20 km de diamètre).
-Ce sont les résidus d'une supernova d'une étoile massive. Elles sont extrêmement denses : une cuillère à café de matière d'étoile à neutrons pèserait des milliards de tonnes.
-Elles peuvent émettre des faisceaux de radiations, formant des pulsars.
-Exemple : Le pulsar du Crabe.
-Trous noirs stellaires :
+=== Étoiles à neutrons ===
+Les étoiles à neutrons sont les vestiges d’étoiles massives après une supernova. Elles sont incroyablement denses et ont des propriétés magnétiques extrêmes.
 
-Se forment lorsqu'une étoile massive (plus de 20 masses solaires) s'effondre sous sa propre gravité à la fin de sa vie. La gravité est si forte qu'elle empêche même la lumière de s'en échapper.
-Exemple : Cygnus X-1.
-4. Types particuliers d'étoiles
-Étoiles variables :
+==== Pulsar ====
+Un pulsar est une étoile à neutrons qui émet des faisceaux d'ondes radio ou de lumière visible à intervalles réguliers, dues à sa rotation rapide.
 
-Leur luminosité varie dans le temps à cause de changements internes ou d'interactions avec une étoile compagnon. Les étoiles variables céphéides sont particulièrement importantes pour mesurer les distances dans l'univers.
-Exemple : Delta Cephei.
-Étoiles Wolf-Rayet :
+==== Magnétar ====
+Un magnétar est une étoile à neutrons avec un champ magnétique extrêmement puissant, qui peut provoquer des sursauts d’énergie violents.
 
-Très massives (plus de 20 masses solaires) et brillantes, elles perdent beaucoup de leur masse sous forme de vents stellaires intenses.
-Exemple : Gamma Velorum.
-Étoiles binaires :
+=== Nébuleuses ===
 
-Deux étoiles en orbite autour d'un centre de masse commun. Certaines binaires interagissent, transférant de la matière d'une étoile à l'autre.
-Exemple : Sirius A et B.
+Les nébuleuses sont des nuages de gaz et de poussière où naissent les étoiles. Ce sont des pépinières stellaires, et elles peuvent aussi être formées par l'explosion d'une supernova.
 
-==Sources et notes==
+=== Amas stellaires ===
 
-===Notes===
+Les amas stellaires sont des groupes d’étoiles qui sont nées dans la même région de l’espace à partir du même nuage de gaz. Il existe deux types principaux d'amas : les amas ouverts et les amas globulaires.
 
-*
+=== Gaz stellaires ===
 
-===Sources===
+Les étoiles sont principalement composées d'hydrogène et d'hélium. Ces gaz sont transformés par fusion nucléaire en éléments plus lourds au cours de la vie d’une étoile.
 
-*[[Lien Texte_lien]]
+== Sources et notes ==
+
+=== Notes ===
+* Les étoiles jaunes sont les plus abondantes dans notre voisinage galactique.
+* Une supernova peut laisser derrière elle soit une [[Étoiles|étoile]] à neutrons, soit un [[Trou noir|trou noir]], selon la masse initiale de l'étoile.
+* Les pulsars sont souvent comparés à des phares cosmiques à cause de leur émission régulière de rayonnement.
+* Le Soleil deviendra une [[Étoiles|naine blanche]] après avoir passé par une phase de [[Étoiles|géante rouge]].
+
+=== Sources ===
+* [https://fr.wikipedia.org/wiki/%C3%89toile Wikipédia Étoile]
+* [https://www.acielouvert.ipsa.fr/astronomie A ciel ouvert - Astronomie]
+* [https://www.youtube.com/@ScienceExplained Science Explained - YouTube]
+* [https://www.youtube.com/@AstrophysiqueFacile Astrophysique Facile - YouTube]
