@@ -33,6 +33,7 @@ Les naines noires sont théoriquement des naines blanches qui ont complètement 
 
 === Étoiles à neutrons ===
 Les étoiles à neutrons sont les vestiges d’étoiles massives après une supernova. Elles sont incroyablement denses et ont des propriétés magnétiques extrêmes.
+[[https://github.com/Torchinm/Torchin_Rinaldi/blob/bf34c333e41b5f8a300c361930f60516d99d4cea/Neutrons.png|frame]]
 
 ==== Pulsar ====
 Un pulsar est une étoile à neutrons qui émet des faisceaux d'ondes radio ou de lumière visible à intervalles réguliers, dues à sa rotation rapide.
