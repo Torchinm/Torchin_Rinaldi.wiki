@@ -1,5 +1,79 @@
 __TOC__
 
+1. Étoiles de la séquence principale (naines)
+La plupart des étoiles de l'univers sont des étoiles de la séquence principale, y compris notre Soleil. Elles convertissent de l'hydrogène en hélium par fusion nucléaire dans leur noyau.
+
+Naines rouges (type M) :
+
+Température de surface : < 3 500 K
+Masse : 0,08 à 0,6 masse solaire
+Très communes, petites et relativement froides. Elles brillent faiblement et leur durée de vie est très longue (des centaines de milliards d'années).
+Exemples : Proxima Centauri.
+Naines oranges (type K) :
+
+Température de surface : 3 500 à 5 000 K
+Masse : 0,6 à 0,8 masse solaire
+Moins lumineuses que le Soleil, mais plus chaudes que les naines rouges.
+Exemples : Alpha Centauri B.
+Naines jaunes (type G) :
+
+Température de surface : 5 000 à 6 000 K
+Masse : 0,8 à 1,2 masse solaire
+Étoiles comme notre Soleil, dont la durée de vie est d'environ 10 milliards d'années.
+Exemple : Le Soleil.
+Naines bleues (type O et B) :
+
+Température de surface : > 10 000 K
+Masse : > 2 masses solaires
+Très massives, extrêmement lumineuses et chaudes. Elles brûlent leur carburant très rapidement et vivent seulement quelques millions d'années.
+Exemples : Rigel, Naos.
+2. Géantes et supergéantes
+Les étoiles massives évoluent en géantes et supergéantes après avoir quitté la séquence principale.
+
+Géantes rouges :
+
+Température de surface : 2 000 à 4 000 K
+Une étoile de masse modérée (comme le Soleil) devient une géante rouge lorsqu'elle commence à fusionner l'hélium après avoir épuisé son hydrogène.
+Très grandes, mais relativement froides à la surface.
+Exemples : Bételgeuse.
+Supergéantes :
+
+Température : Varie selon le type (rouge, bleue)
+Masses très élevées (plusieurs dizaines de masses solaires), extrêmement brillantes et volumineuses. Elles finissent souvent leur vie en supernova.
+Exemples : Antarès, Rigel.
+3. Étoiles mortes (restes stellaires)
+Ces objets stellaires sont les produits finaux de l'évolution des étoiles.
+
+Naines blanches :
+
+Température : > 100 000 K (au départ, mais refroidissent lentement)
+Résidu d'une étoile comme le Soleil après avoir épuisé son carburant et expulsé ses couches extérieures. Dense et de la taille de la Terre environ, mais très massive.
+Elles finissent par se refroidir en devenant des naines noires (théorique, car aucune n'a encore eu le temps de le faire depuis le début de l'univers).
+Exemple : Sirius B.
+Étoiles à neutrons :
+
+Masse : 1,4 à 3 masses solaires (mais compressées en une sphère d'environ 20 km de diamètre).
+Ce sont les résidus d'une supernova d'une étoile massive. Elles sont extrêmement denses : une cuillère à café de matière d'étoile à neutrons pèserait des milliards de tonnes.
+Elles peuvent émettre des faisceaux de radiations, formant des pulsars.
+Exemple : Le pulsar du Crabe.
+Trous noirs stellaires :
+
+Se forment lorsqu'une étoile massive (plus de 20 masses solaires) s'effondre sous sa propre gravité à la fin de sa vie. La gravité est si forte qu'elle empêche même la lumière de s'en échapper.
+Exemple : Cygnus X-1.
+4. Types particuliers d'étoiles
+Étoiles variables :
+
+Leur luminosité varie dans le temps à cause de changements internes ou d'interactions avec une étoile compagnon. Les étoiles variables céphéides sont particulièrement importantes pour mesurer les distances dans l'univers.
+Exemple : Delta Cephei.
+Étoiles Wolf-Rayet :
+
+Très massives (plus de 20 masses solaires) et brillantes, elles perdent beaucoup de leur masse sous forme de vents stellaires intenses.
+Exemple : Gamma Velorum.
+Étoiles binaires :
+
+Deux étoiles en orbite autour d'un centre de masse commun. Certaines binaires interagissent, transférant de la matière d'une étoile à l'autre.
+Exemple : Sirius A et B.
+
 ==Sources et notes==
 
 ===Notes===
