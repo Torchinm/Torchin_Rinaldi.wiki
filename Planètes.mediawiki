@@ -17,4 +17,6 @@ Parmi
 <br>
 ==Les planètes géantes==
 <br>
-Les planètes géantes sont divisées en 2 catégories : les planètes géantes gazeuses et les planètes géantes glacées. Les géantes gazeuses sont caractérisées par leurs compositions d'hydrogène et d'hélium et l'absence de surface solide. Elles sont aussi caractérisées par leurs atmosphères épaisse et nuageuses et la présence tempêtes. Elles sont à des températures variées, mais généralement plus chaudes que les géantes glaciaires d'ailleurs comparées aux glaciares, les géantes gazeuses sont plus grandes. Dans notre système solaire, on en retrouve 2 : Uranus et Neptune.
+===Les géantes gazeuses===
+Les planètes géantes sont divisées en 2 catégories : les planètes géantes gazeuses et les planètes géantes glacées. Les géantes gazeuses sont caractérisées par leurs compositions d'hydrogène et d'hélium et l'absence de surface solide. Elles sont aussi caractérisées par leurs atmosphères épaisse et nuageuses et la présence tempêtes. Elles sont à des températures variées, mais généralement plus chaudes que les géantes glacées, d'ailleurs comparées aux glacées, les géantes gazeuses sont plus grandes. Dans notre système solaire, on en retrouve 2 : Saturne et Jupiter.
+
