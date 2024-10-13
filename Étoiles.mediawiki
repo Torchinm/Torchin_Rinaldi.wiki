@@ -44,6 +44,7 @@ Un magnétar est une étoile à neutrons avec un champ magnétique extrêmement 
 === Nébuleuses ===
 
 Les nébuleuses sont des nuages de gaz et de poussière où naissent les étoiles. Ce sont des pépinières stellaires, et elles peuvent aussi être formées par l'explosion d'une supernova.
+[[https://github.com/Torchinm/Torchin_Rinaldi/blob/b42d7f9488009999445ca08da623866e7e3865eb/nebuleuse-crabe-une.jpg|frame]]
 
 ==== Amas stellaires ====
 
