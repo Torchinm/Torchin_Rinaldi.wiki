@@ -9,6 +9,8 @@ D'ailleurs l'espace peut aussi se définir en opposition à l'atmosphère terres
 
 Malgré que l'espace, en dehors de notre planète, soit extrêmement hostile et que la présence de vie sur d'autre planète ne soit pas encore confirmée, l'espace regorge d'astres, de phénomènes spatiaux formidables et captivants et vous allez en découvrir une belle partie sur ce wiki.
 
+[[https://github.com/Torchinm/Torchin_Rinaldi/blob/bbfb15ff9ec0a29b52492adeab182599dd0c6800/THOMAS-PESQUET-1024x597.png|frame]]
+
 ==Sommaire==
 *[[Home|Acceuil]]
 *[[Étoiles|Étoiles]]
