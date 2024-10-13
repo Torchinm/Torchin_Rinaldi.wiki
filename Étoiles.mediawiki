@@ -7,6 +7,7 @@ Les étoiles naissent dans des nébuleuses, des nuages de gaz et de poussière. 
 == Types d'étoiles ==
 
 Les étoiles sont des astres en fusion nucléaire dont la luminosité varie selon leur composition et leur taille. Elles constituent la majorité des objets visibles dans le ciel nocturne et viennent dans plusieurs types.
+[[https://github.com/Torchinm/Torchin_Rinaldi/blob/77acb31e98a3fea6a01b6c8410bf4f1e21472ea5/Capture%20d'écran%202024-10-13%20223259.png|frame]]
 
 === Naines brunes ===
 Les naines brunes sont des étoiles ratées, ayant une masse insuffisante pour initier la fusion de l'hydrogène. Elles sont plus massives que des [[Planètes|planètes]] géantes comme Jupiter, mais ne produisent pas de lumière visible. 
