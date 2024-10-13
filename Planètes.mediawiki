@@ -1,4 +1,4 @@
-Il existe différents types de planètes dans l'Univers et la quasi-totalité de ces types sont retrouvables dans notre système solaire. On peut classifié ces différents types de planètes en 4 grandes catégories : les planètes tellurique, les planètes géantes, les planètes naines et les planètes orphelines. Je vous laisse découvrir toutes leurs caractéristiques à travers ce wiki.
+Il existe différents types de planètes dans l'Univers et la quasi-totalité de ces types sont retrouvables dans notre système solaire. On peut classifié ces différents types de planètes en 4 grandes catégories : les planètes tellurique et les planètes géantes. Je vous laisse découvrir toutes leurs caractéristiques à travers ce wiki.
 <br>
 <br>
 ==Les planètes telluriques==
@@ -10,13 +10,13 @@ Dans notre système solaire, nous avons 4 planètes telluriques : Mercure, Mars,
 [[https://github.com/Torchinm/Torchin_Rinaldi/blob/1062b228ad2fbf3050f84902ab38cfa089e5636b/Plan%C3%A8tes%20telluriques.jpg|frame]]
 <br>
 <br>
-===Notes===
-Parmi
-<br>
-<br>
 <br>
 ==Les planètes géantes==
 <br>
 ===Les géantes gazeuses===
 Les planètes géantes sont divisées en 2 catégories : les planètes géantes gazeuses et les planètes géantes glacées. Les géantes gazeuses sont caractérisées par leurs compositions d'hydrogène et d'hélium et l'absence de surface solide. Elles sont aussi caractérisées par leurs atmosphères épaisse et nuageuses et la présence tempêtes. Elles sont à des températures variées, mais généralement plus chaudes que les géantes glacées, d'ailleurs comparées aux glacées, les géantes gazeuses sont plus grandes. Dans notre système solaire, on en retrouve 2 : Saturne et Jupiter.
 
+
+
+==Notes==
+Parmi les planètes présentées ci-dessus, il existe quelques variantes de planètes qui ont leurs spécificités comme les planètes naines et les planètes orphelines. Toutes deux pouvant être des planètes géantes ou telluriques, les naines ont la particularité de ne pas avoir complètement nettoyer les déchets qui sont en orbite autour d'elles, tandis que les orphelines ont la particularité de ne pas être raccrocher à une étoile.
