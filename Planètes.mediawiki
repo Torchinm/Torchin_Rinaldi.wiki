@@ -17,4 +17,4 @@ Parmi
 <br>
 ==Les planètes géantes==
 <br>
-Les planètes géantes sont divisées en 2 catégories : les planètes géantes gazeuses et les planètes géantes glacées.
+Les planètes géantes sont divisées en 2 catégories : les planètes géantes gazeuses et les planètes géantes glacées. Les géantes gazeuses sont caractérisées par leurs compositions d'hydrogène et d'hélium et l'absence de surface solide. Elles sont aussi caractérisées par 
