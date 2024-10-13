@@ -14,8 +14,9 @@ Dans notre système solaire, nous avons 4 planètes telluriques : Mercure, Mars,
 <br>
 Les planètes géantes gazeuses et géantes glacées caractérisées par leurs compositions d'hydrogène et d'hélium et l'absence de surface solide. Elles sont aussi caractérisées par leurs atmosphères épaisse et nuageuses et la présence tempêtes. Elles sont à des températures variées, mais généralement plus chaudes que les géantes glacées, d'ailleurs, comparées aux glacées, les géantes gazeuses sont plus grandes. Dans notre système solaire, on en retrouve 2 : Saturne et Jupiter.
 <br>
+===Nos géantes gazeuses===
 [[https://github.com/Torchinm/Torchin_Rinaldi/blob/f7a4e06eed3e7a5a7c675f6876c417cb19bb4689/gazeuses.jpg|frame]]
-===Les géantes glacées de notre système===
+===Nos géantes glacées===
 [[https://github.com/Torchinm/Torchin_Rinaldi/blob/069a61b5c868f98de3c951a74bab99a9b5eb6a22/Glaciaire.jpg|frame]]
 <br>
 ==Notes==
