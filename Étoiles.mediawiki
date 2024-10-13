@@ -7,43 +7,51 @@ Les étoiles naissent dans des nébuleuses, des nuages de gaz et de poussière. 
 == Types d'étoiles ==
 
 Les étoiles sont des astres en fusion nucléaire dont la luminosité varie selon leur composition et leur taille. Elles constituent la majorité des objets visibles dans le ciel nocturne et viennent dans plusieurs types.
+
 [[https://github.com/Torchinm/Torchin_Rinaldi/blob/77acb31e98a3fea6a01b6c8410bf4f1e21472ea5/Capture%20d'écran%202024-10-13%20223259.png|frame]]
 
 === Naines brunes ===
+
 Les naines brunes sont des étoiles ratées, ayant une masse insuffisante pour initier la fusion de l'hydrogène. Elles sont plus massives que des [[Planètes|planètes]] géantes comme Jupiter, mais ne produisent pas de lumière visible. 
 
 === Étoiles jaunes ===
+
 Les étoiles jaunes, comme notre Soleil, sont des étoiles de la séquence principale qui convertissent de l’hydrogène en hélium dans leur noyau.
 
 === Géantes bleues ===
+
 Les géantes bleues sont des étoiles massives et très chaudes, dont la couleur bleue provient de leur température de surface élevée. Ces étoiles brillent intensément mais ont une durée de vie courte à cause de leur taille.
 
-!!!!! MET UNE IMAGE ICI !!!!!
-(Description de l'image recherchée : Illustration d'une géante bleue avec ses caractéristiques principales comme la taille et la luminosité comparées au soleil.)
-
 === Géantes rouges ===
+
 Les géantes rouges sont des étoiles en fin de vie qui ont épuisé leur stock d'hydrogène. Elles s'étendent énormément en refroidissant, prenant une couleur rougeâtre.
 
 === Naines blanches ===
+
 Les naines blanches sont les restes d'une [[Étoiles|étoile]] de taille moyenne, comme le Soleil, après qu'elle a expulsé ses couches externes. Elles sont extrêmement denses et chaudes, mais elles finissent par se refroidir pour devenir des naines noires.
 [[https://github.com/Torchinm/Torchin_Rinaldi/blob/069db2933430ea478ee07ae9166ee380b35263ae/viesoleil.jpg|frame]]
 
 === Naines noires ===
+
 Les naines noires sont théoriquement des naines blanches qui ont complètement perdu leur chaleur et lumière. Aucune n’a été observée, car l'univers est trop jeune pour en contenir.
 
 === Étoiles à neutrons ===
+
 Les étoiles à neutrons sont les vestiges d’étoiles massives après une supernova. Elles sont incroyablement denses et ont des propriétés magnétiques extrêmes.
 [[https://github.com/Torchinm/Torchin_Rinaldi/blob/bf34c333e41b5f8a300c361930f60516d99d4cea/Neutrons.png|frame]]
 
 ==== Pulsar ====
+
 Un pulsar est une étoile à neutrons qui émet des faisceaux d'ondes radio ou de lumière visible à intervalles réguliers, dues à sa rotation rapide.
 
 ==== Magnétar ====
+
 Un magnétar est une étoile à neutrons avec un champ magnétique extrêmement puissant, qui peut provoquer des sursauts d’énergie violents.
 
 === Nébuleuses ===
 
 Les nébuleuses sont des nuages de gaz et de poussière où naissent les étoiles. Ce sont des pépinières stellaires, et elles peuvent aussi être formées par l'explosion d'une supernova.
+
 [[https://github.com/Torchinm/Torchin_Rinaldi/blob/b42d7f9488009999445ca08da623866e7e3865eb/nebuleuse-crabe-une.jpg|frame]]
 
 ==== Amas stellaires ====
@@ -57,12 +65,14 @@ Les étoiles sont principalement composées d'hydrogène et d'hélium. Ces gaz s
 == Sources et notes ==
 
 === Notes ===
+
 * Les étoiles jaunes sont les plus abondantes dans notre voisinage galactique.
 * Une supernova peut laisser derrière elle soit une [[Étoiles|étoile]] à neutrons, soit un [[Trou noir|trou noir]], selon la masse initiale de l'étoile.
 * Les pulsars sont souvent comparés à des phares cosmiques à cause de leur émission régulière de rayonnement.
 * Le Soleil deviendra une [[Étoiles|naine blanche]] après avoir passé par une phase de [[Étoiles|géante rouge]].
 
 ===Sources===
+
 * [https://fr.wikipedia.org/wiki/Étoile Wikipédia Étoiles]
 * [https://www.youtube.com/@DIMENSI0N/featured Vulgarisateur Dimension]
 * [https://www.youtube.com/@hugolisoiryoutube DNDE Des frères Lisoirs]
